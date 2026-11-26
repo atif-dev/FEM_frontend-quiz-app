@@ -2,7 +2,11 @@ const urlParams = new URLSearchParams(window.location.search);
 const completedQuizData = urlParams.get('data');
 
 let completedQuiz;
-completedQuiz = JSON.parse(completedQuizData);
+try{
+    completedQuiz = JSON.parse(completedQuizData);
+}catch(e){
+    console.log("Something went wrong.");
+}
 
 let quizCategoryImg = document.querySelector("#quiz_category_img");
 let title = document.querySelector("#title");
@@ -12,12 +16,12 @@ let quizCategory = document.querySelector("#quiz_category");
 let obtainedScore = document.querySelector("#obtained_score");
 
 if (Object.keys(completedQuiz).length !== 0) {
-    quizCategoryImg.src = completedQuiz.quiz_category_image;
-    title.innerHTML = completedQuiz.quiz_title;
+    quizCategoryImg.src = completedQuiz.quiz_category_image ?? "";
+    title.innerHTML = completedQuiz.quiz_title ?? "";
     quizCompleted.innerHTML = (completedQuiz.quiz_completed_state) == 10 ? "Quiz completed" : "";
-    quizCategoryImg1.src = completedQuiz.quiz_category_image;
-    quizCategory.innerHTML = completedQuiz.quiz_title;
-    obtainedScore.innerHTML = completedQuiz.score;
+    quizCategoryImg1.src = completedQuiz.quiz_category_image ?? "";
+    quizCategory.innerHTML = completedQuiz.quiz_title ?? "";
+    obtainedScore.innerHTML = completedQuiz.score ?? "";
 }else{
     let footer = document.querySelector("footer");
     
@@ -27,7 +31,7 @@ if (Object.keys(completedQuiz).length !== 0) {
     footer.appendChild(errorBlock);
 }
 
-const OBTAINED_SCORE = completedQuiz.score;
+const OBTAINED_SCORE = completedQuiz.score ?? "";
 const totalScore = 10;
 
 let particles = {

@@ -50,7 +50,7 @@ Users should be able to:
 
 ### My process
 
-  - Developed for 1440px, 768px and 375px widths.
+  - Initially developed for 1440px, 768px and 375px widths. Later, code was modified for other screens(view is good for 1440px, 768px and 375px widths and less good for other screens).
   - Developed in terms of code readability.
   - Added keyboard accessibility.
   - Coded JS as defensive programming.
@@ -63,7 +63,7 @@ Users should be able to:
   - Light and dark mode.
   - Progress bar growth.
   - Tranferring data from one JS page to another (Google search help).
-  - Celebration animation by using confetti (Origin: Thapa Technical Youtube video).
+  - Celebration animation by using confetti (Source: Thapa Technical Youtube video).
 
 ### Useful resources
 

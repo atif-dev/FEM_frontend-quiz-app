@@ -2,8 +2,10 @@ const urlParams = new URLSearchParams(window.location.search);
 const quizData = urlParams.get('data');
 
 let quiz;
-if(quizData){
+try{
 	quiz = JSON.parse(quizData);
+}catch (e){
+	console.log("Something went wrong.");
 }
 
 /*homepage's theme state in questions' page*/
@@ -20,8 +22,8 @@ let option1 = document.querySelector("#option1");
 let option2 = document.querySelector("#option2");
 let option3 = document.querySelector("#option3");
 
-quizCategoryImg.src = quiz.icon;
-title.innerHTML = quiz.title;
+quizCategoryImg.src = quiz.icon ?? "";
+title.innerHTML = quiz.title ?? "";
 
 let questionText = quiz.questions[0];
 let questionNum = document.querySelector("#question_no");
@@ -73,8 +75,10 @@ function selectOption(){
 		    current1[0].className = current1[0].className.replace(" active1", "");
 		  }
 
-		  this.className += " active";
-		  choiceIndices[i].className += " active1";
+		  /*this.className += " active";*/ 
+		  this.classList.add("active"); //separation of concerns
+		  /*choiceIndices[i].className += " active1";*/
+		  choiceIndices[i].classList.add("active1")
 		  currentIndex = choiceIndices[i];
 		  selectedAnswerBlock = options[i];
 		  selectedAnswer = document.querySelector("#option" + i);
@@ -138,11 +142,14 @@ submitBtn.addEventListener("click", function(){
 
 	}else{
 		if(selectedAnswer.innerText == questionText.answer){
-			selectedAnswerBlock.className += " correct-ans";
+			/*selectedAnswerBlock.className += " correct-ans";*/
+			selectedAnswerBlock.classList.add("correct-ans");
+
 			selectedAnswerBlock.children[0].insertAdjacentHTML('afterend','<span><img src="./assets/images/icon-correct.svg"></span>');
 			score++;
 		}else{
-			selectedAnswerBlock.className += " wrong-ans";
+			/*selectedAnswerBlock.className += " wrong-ans";*/
+			selectedAnswerBlock.classList.add("wrong-ans");
 			selectedAnswerBlock.children[0].insertAdjacentHTML('afterend','<span><img src="./assets/images/icon-incorrect.svg"></span>');
 			for(let a = 0; a<options.length; a++){
 				if(options[a].children[0].children[1].innerText == questionText.answer){
