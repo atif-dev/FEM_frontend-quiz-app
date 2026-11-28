@@ -196,6 +196,18 @@ main{
 	box-shadow: 0px 0px 50px rgba(143, 160, 193, 0.5);
 }
 
+.a11y{
+	font-size: 1.75rem;
+	font-weight: var(--medium);
+	color: var(--blue-900);
+}
+
+.score{
+	font-size: 9rem;
+	font-weight: var(--medium);
+	color: var(--blue-900);
+}
+
 /*light-dark mode code start*/
 .theme-switch{
 	display: flex;

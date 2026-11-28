@@ -38,20 +38,8 @@ main{
 	align-items: center;
 }
 
-.score{
-	font-size: 9rem;
-	font-weight: var(--medium);
-	color: var(--blue-900);
-}
-
 .total-score{
 	font-size: 1.5rem;
-}
-
-.a11y{
-	font-size: 1.75rem;
-	font-weight: var(--medium);
-	color: var(--blue-900);
 }
 
 .a11y-icon{
