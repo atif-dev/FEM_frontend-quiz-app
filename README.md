@@ -45,7 +45,7 @@ Users should be able to:
 
 ### Links
 
-- Frontend Mentor solution url:    
+- Frontend Mentor solution url: https://www.frontendmentor.io/solutions/frontend-quiz-app-E7VC39pJ2q    
 - Live Site URL: https://atif-dev.github.io/FEM_frontend-quiz-app/
 
 ### My process
@@ -78,4 +78,4 @@ Users should be able to:
 Completed this project using my existing knowledge plus with the help of Google and chatGPT. Process of building also includes explore code, understand it and modify as per need.
  
 **✨Built in a right way and learn in a right way✨**
- 
+
