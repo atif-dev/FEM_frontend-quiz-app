@@ -1,15 +1,15 @@
 function toggleDarkMode() {
    const background = document.body;
-   background.classList.toggle("dark-mode");
+   background.classList.toggle("light-mode");
    
    const themeIcons = document.querySelectorAll(".theme-icon");
    themeIcons.forEach((themeIcon,i) =>{
-   themeIcon.classList.toggle("light");
+   themeIcon.classList.toggle("dark");
    });
 
-   const lightBlocks = document.querySelectorAll(".light-block");
-   lightBlocks.forEach((lightBlock,i) =>{
-   lightBlock.classList.toggle("blue-850");
+   const darkBlocks = document.querySelectorAll(".dark-block");
+   darkBlocks.forEach((darkBlock,i) =>{
+   darkBlock.classList.toggle("blue-850");
    });
 
    const lightTexts2 = document.querySelectorAll(".light-texts2");

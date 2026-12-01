@@ -26,7 +26,7 @@
 }
 
 body{
-	background: url("./assets/images/pattern-background-desktop-light.svg");
+	background: #313E51 url("./assets/images/pattern-background-desktop-dark.svg");
 	background-repeat: no-repeat;
 	background-size: cover;
 	display: grid;
@@ -214,15 +214,15 @@ main{
 	gap: 1em;
 }
 
-.dark-mode {
-  background:  #313E51 url("./assets/images/pattern-background-desktop-dark.svg");
+.light-mode {
+  background: url("./assets/images/pattern-background-desktop-light.svg");
   background-repeat: no-repeat;
 	background-size: cover;
   color: white;
 }
 
-.light{
-	fill: white;
+.dark{
+	fill: #626C7F;
 }
 
 .blue-850{
@@ -272,7 +272,7 @@ main{
   display: inline-block;
   position: absolute;
   top: 50%;
-  left: 4px;
+  left: 23.5px;
   width: 20px;
   height: 20px;
   background: white;
@@ -282,7 +282,7 @@ main{
 }
 
 .switch input:checked + span:before {
-  left: 23.5px;
+  left: 4px;
 }
 /*light-dark mode code end*/
 
