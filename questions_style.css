@@ -102,6 +102,41 @@ main .right-section{
 
 }
 
+@media (max-width: 700px){
+	.option p{
+		gap: 0.4em;
+    font-size: 1.3rem;
+	}
+
+	.choice-index{
+		width: 40px;
+    height: 40px;
+	}
+
+	.choice{
+		font-size: 1.1rem;
+	}
+
+	.left-section{
+		align-self: center;
+		margin: 0 1em;
+	}
+
+	.question{
+		font-size: 1.5rem;
+	}
+
+	header{
+		margin-left: 1.7em;
+    	margin-right: 1.7em;
+	}
+
+	.submit{
+		margin-top: 0;
+		padding: 20px;
+	}
+}
+
 @media (max-width: 375px){
 	header{
 		margin-top: 1em;
@@ -166,6 +201,10 @@ main .right-section{
 	.option{
 		width: 345px;
     	max-width: unset;
+	}
+
+	.left-section{
+		margin: unset;
 	}
 
 }

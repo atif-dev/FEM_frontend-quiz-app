@@ -112,6 +112,34 @@ main div:nth-of-type(2){
 	}
 }
 
+@media (max-width: 700px){
+	.a11y-category{
+		font-size: 1.5rem;
+	}
+
+	.quiz-status{
+		font-size: 2.5rem;
+    	text-align: center;
+	}
+
+	.a11y{
+		font-size: 1.5rem;
+	}
+
+	.score{
+		font-size: 6rem;
+	}
+
+	.total-score{
+		font-size: 1.1rem;
+	}
+
+	.play-again-btn{
+		padding: 1rem 1rem;
+		font-size: 1.5rem;
+	}
+}
+
 @media (max-width: 375px){
 	body{
 		margin: 0 20px;
