@@ -289,12 +289,12 @@ main{
 @media (max-width: 1200px){
 
 	body{
-		background: url(./assets/images/pattern-background-tablet-light.svg);
+		background: #313E51 url(./assets/images/pattern-background-tablet-dark.svg);
 		background-repeat: no-repeat;
 	}
 
-	body.dark-mode {
-      background-image: url("./assets/images/pattern-background-tablet-dark.svg");
+	body.light-mode {
+      background-image: url("./assets/images/pattern-background-tablet-light.svg");
    }
 
 	main{
@@ -340,27 +340,43 @@ main{
 
 	.instructions{
 		align-items: center;
+		font-size: 1rem;
 	}
 
 	.option{
 		width: 100vw;
-    max-width: 640px;
+    /*max-width: 640px;*/
+		max-width: 22rem;
+		padding: 0.5em;
 	}
 
 	.heading{
-		font-size: 3rem;
+		font-size: 2.5rem;
+	}
+
+	.quest-category-text{
+		font-size: 1.3rem;
+	}
+
+	.quest-category-icon {
+    padding: 0.3em;
+    border-radius: 1em;
+	}
+
+	header{
+		margin-right: 1em;
 	}
 }
 
 @media (max-width: 375px){
 
 	body{
-		background: url(./assets/images/pattern-background-mobile-light.svg);
+		background: #313E51 url(./assets/images/pattern-background-mobile-dark.svg);
 		background-repeat: no-repeat;
 	}
 
-	body.dark-mode {
-      background-image: url("./assets/images/pattern-background-mobile-dark.svg");
+	body.light-mode {
+      background-image: url("./assets/images/pattern-background-mobile-light.svg");
   }
 
 	header{
@@ -412,11 +428,12 @@ main{
 	.switch input + span:before{
 		width: 12px;
 		height: 12px;
+		left: 16px;
 	}
 
-	.switch input:checked + span:before {
+	/*.switch input:checked + span:before {
     left: 15.9px;
-  }
+  }*/
 
   .sun-icon, .moon-icon{
   	width: 17px;

@@ -50,7 +50,7 @@ Users should be able to:
 
 ### My process
 
-  - Initially developed for 1440px, 768px and 375px widths. Later, code was modified for other screens(view is good for 1440px, 768px and 375px widths and less good for other screens).
+  - Initially developed for 1440px, 768px and 375px widths. Later, code was modified for other screens(view is good for 1440px, 768px and 375px widths and enough good for other screens).
   - Developed in terms of code readability.
   - Added keyboard accessibility.
   - Coded JS as defensive programming.
